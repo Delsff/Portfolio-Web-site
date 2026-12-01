@@ -2,8 +2,7 @@
 
 Personal portfolio website built with **React**, **TypeScript**, **Tailwind CSS** and **Framer Motion**. Presents my background, technical stack, full-stack and frontend projects (`TaskFlow`, `Roast & Bean`, `Banking Company`, `Online Platform`), and an interactive contact form.
 
-[![Live Demo](https://img.shields.io/badge/demo-online-brightgreen?style=for-the-badge&logo=netlify)](https://portfolio165.netlify.app/)<img width="1895" height="891" alt="Снимок экрана 2026-12-01 172158" src="https://github.com/user-attachments/assets/76de89e1-ad32-4d79-98d4-2fe439fbf949" />
-
+[![Live Demo](https://img.shields.io/badge/demo-online-brightgreen?style=for-the-badge&logo=netlify)](https://portfolio165.netlify.app/)
 
 > ✉️ Open to junior full-stack roles, internships, and freelance web development projects.
 
@@ -72,7 +71,8 @@ portfolio/
 │   │   └── profile.ts     # name, email, location, GitHub and LinkedIn URLs
 │   ├── App.tsx
 │   └── main.tsx
-└── index.html]
+└── index.html
 
+```
 
-<img width="1895" height="891" alt="Снимок экрана 2026-12-01 172158" src="https://github.com/user-attachments/assets/5300f9f8-23fc-4bf5-8b13-efe857966476" />
+<img width="1895" height="891" alt="Снимок экрана 2026-12-01 172158" src="https://github.com/user-attachments/assets/76de89e1-ad32-4d79-98d4-2fe439fbf949" />
