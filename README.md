@@ -1,75 +1,78 @@
-# React + TypeScript + Vite
+# 🧑‍💻 Danyil Podliesovskyi — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio website built with **React**, **TypeScript**, **Tailwind CSS** and **Framer Motion**. Presents my background, technical stack, full-stack and frontend projects (`TaskFlow`, `Roast & Bean`, `Banking Company`, `Online Platform`), and an interactive contact form.
 
-Currently, two official plugins are available:
+[![Live Demo](https://img.shields.io/badge/demo-online-brightgreen?style=for-the-badge&logo=netlify)](https://portfolio165.netlify.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+> ✉️ Open to junior full-stack roles, internships, and freelance web development projects.
 
-## React Compiler
+---
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## Tech Stack
 
-Note: This will impact Vite dev & build performances.
+**Frontend**
+- **Framework:** React (TypeScript), Vite
+- **Styling:** Tailwind CSS
+- **Animations:** Framer Motion (`FadeIn` reveal wrappers and interactive hover states)
+- **Icons:** Lucide React, React Icons
 
-## Expanding the ESLint configuration
+**Contact & Integrations**
+- **Contact Form:** Custom email submission flow (`ContactForm` component)
+- **Profile Data:** Centralized configuration (`src/data/profile.ts`)
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+**Quality & Hosting**
+- **Version Control:** Git, GitHub
+- **Hosting:** Netlify
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+---
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Sections & Features
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-]);
+### Header & Hero
+- **Sticky Navigation:** quick anchor jumps to `#about`, `#skills`, `#projects`, and `#contact`
+- **Mobile Menu:** smooth collapsible drawer with toggle state and auto-close on link selection
+- **Hero Callouts:** direct CTAs (`View my work`, `Get in touch`) and quick links to GitHub, LinkedIn, and email
+
+### About Me
+- **Overview:** summary of hands-on full-stack experience from database schema to UI
+- **What I Offer:** full-stack web apps, REST APIs with auth/validation/tests, responsive React UIs, bug fixing/refactoring, and deployment setup
+- **Core Stack & Role Cards:** clean breakdown across Frontend, Backend, Testing & Deployment, and Way of Working
+
+### Skills & Technologies
+- **Categorized Stack:** grouped into **Frontend**, **Backend**, **Database**, and **Testing & Tools**
+- **Currently Learning:** highlights ongoing growth areas (`Python`, `DevOps`, `C++`)
+
+### Featured Projects
+- **Full-Stack & Frontend Cards:** project cards with preview screenshots, role badges (`Full stack` / `Frontend`), concise descriptions, tech tags, GitHub repository links, and live demo links
+
+### Contact & Footer
+- **Contact Details:** direct `mailto` link, location block, social links, and an interactive message form
+- **Footer:** brand mark, quick navigation links, social icons, and dynamic copyright year
+
+---
+
+## Project Structure
+
+```text
+portfolio/
+├── public/
+│   └── imgProject/        # project preview screenshots
+├── src/
+│   ├── components/
+│   │   ├── Animate/       # Framer Motion wrappers (FadeIn)
+│   │   ├── Form/          # contact form component (FormEmail)
+│   │   ├── Header.tsx
+│   │   ├── AboutMe.tsx
+│   │   ├── Skills.tsx
+│   │   ├── FeaturedProjects.tsx
+│   │   ├── Contact.tsx
+│   │   └── Footer.tsx
+│   ├── data/
+│   │   └── profile.ts     # name, email, location, GitHub and LinkedIn URLs
+│   ├── App.tsx
+│   └── main.tsx
+└── index.html
+
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x';
-import reactDom from 'eslint-plugin-react-dom';
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-]);
-```
+<img width="1895" height="891" alt="Снимок экрана 2026-12-01 172158" src="https://github.com/user-attachments/assets/76de89e1-ad32-4d79-98d4-2fe439fbf949" />
