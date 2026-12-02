@@ -1,4 +1,3 @@
-import { Heart } from 'lucide-react';
 import { FaGithub, FaLinkedin } from 'react-icons/fa';
 import { HiOutlineMail } from 'react-icons/hi';
 import { FadeIn } from './Animate/FrameMotion';
@@ -74,10 +73,6 @@ export const Footer = () => {
           <div className='flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left'>
             <p className='text-xs sm:text-sm text-zinc-500'>
               © {new Date().getFullYear()} {PROFILE.name}. All rights reserved.
-            </p>
-            <p className='text-xs sm:text-sm text-zinc-500 flex items-center justify-center gap-1.5'>
-              Made with <Heart size={15} className='text-red-500 fill-red-500 inline' /> using{' '}
-              <span className='font-mono text-xs text-zinc-700'>React &amp; Tailwind</span>
             </p>
           </div>
         </div>

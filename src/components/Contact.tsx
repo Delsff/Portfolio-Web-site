@@ -49,12 +49,6 @@ export const Contact = () => {
                 <div className='p-3 bg-zinc-100 rounded-xl text-zinc-900 shrink-0'>
                   <MapPin size={24} />
                 </div>
-                <div className='flex flex-col'>
-                  <span className='font-semibold tracking-tight text-sm text-zinc-900'>
-                    Location
-                  </span>
-                  <span className='text-zinc-500 text-sm sm:text-base'>{PROFILE.location}</span>
-                </div>
               </div>
             </div>
             <div className='mt-8 sm:mt-10'>
