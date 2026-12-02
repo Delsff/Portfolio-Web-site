@@ -2,47 +2,48 @@ import { FaGithub, FaLinkedin } from 'react-icons/fa';
 import { HiOutlineMail } from 'react-icons/hi';
 import { FadeIn } from './Animate/FrameMotion';
 import { PROFILE } from '../data/profile';
+import { NAV_LINKS } from '../data/nav';
 
-const NAV_LINKS = [
-  { label: 'About', href: '#about' },
-  { label: 'Skills', href: '#skills' },
-  { label: 'Projects', href: '#projects' },
-  { label: 'Contact', href: '#contact' },
-];
+const iconLink =
+  'inline-flex items-center justify-center size-10 rounded-full text-zinc-500 ' +
+  'hover:text-zinc-900 hover:bg-zinc-100 transition-colors ' +
+  'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-900';
 
-const iconLink = 'text-zinc-400 hover:text-zinc-900 transition-colors p-1';
+const textLink =
+  'text-sm sm:text-[15px] text-zinc-500 hover:text-zinc-900 transition-colors w-fit ' +
+  'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-900 rounded-sm';
+
+const columnTitle = 'text-sm font-semibold uppercase tracking-wider text-zinc-900';
 
 export const Footer = () => {
   return (
     <FadeIn>
-      <footer className='w-full mt-16 border-t border-zinc-200/80 bg-white font-sans'>
-        <div className='max-w-300 mx-auto px-4 py-12 md:py-16'>
-          <div className='grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12'>
+      <footer className='w-full mt-16 border-t border-zinc-200 bg-white font-sans'>
+        <div className='max-w-300 mx-auto px-4 sm:px-6 pt-12 md:pt-16 pb-10'>
+          <div className='grid grid-cols-1 gap-10 md:grid-cols-[1.5fr_1fr_1fr] md:gap-12'>
             <div className='flex flex-col gap-3'>
-              <h3 className='text-lg sm:text-xl font-mono font-medium tracking-tight text-zinc-900'>
+              <p className='text-lg sm:text-xl font-mono font-medium tracking-tight text-zinc-900'>
                 {PROFILE.name}
-              </h3>
+              </p>
               <p className='text-sm sm:text-[15px] text-zinc-500 leading-relaxed max-w-sm'>
                 Full stack developer building web applications with React, TypeScript and Node.js.
               </p>
             </div>
             <nav className='flex flex-col gap-3' aria-label='Footer'>
-              <h4 className='text-base font-semibold tracking-tight text-zinc-900'>Quick Links</h4>
-              <div className='flex flex-col gap-2.5'>
+              <h2 className={columnTitle}>Quick Links</h2>
+              <ul className='flex flex-col gap-2.5'>
                 {NAV_LINKS.map(({ label, href }) => (
-                  <a
-                    key={href}
-                    href={href}
-                    className='text-sm sm:text-[15px] font-medium text-zinc-500 hover:text-zinc-950 transition-colors w-fit'
-                  >
-                    {label}
-                  </a>
+                  <li key={href}>
+                    <a href={href} className={textLink}>
+                      {label}
+                    </a>
+                  </li>
                 ))}
-              </div>
+              </ul>
             </nav>
             <div className='flex flex-col gap-3'>
-              <h4 className='text-base font-semibold tracking-tight text-zinc-900'>Connect</h4>
-              <div className='flex flex-wrap gap-4 mt-1'>
+              <h2 className={columnTitle}>Connect</h2>
+              <div className='flex flex-wrap items-center gap-1 -ml-2'>
                 <a
                   href={PROFILE.github}
                   target='_blank'
@@ -50,7 +51,7 @@ export const Footer = () => {
                   className={iconLink}
                   aria-label='GitHub'
                 >
-                  <FaGithub size={24} />
+                  <FaGithub size={22} />
                 </a>
                 {PROFILE.linkedin && (
                   <a
@@ -60,20 +61,24 @@ export const Footer = () => {
                     className={iconLink}
                     aria-label='LinkedIn'
                   >
-                    <FaLinkedin size={24} />
+                    <FaLinkedin size={22} />
                   </a>
                 )}
                 <a href={`mailto:${PROFILE.email}`} className={iconLink} aria-label='Email'>
-                  <HiOutlineMail size={24} />
+                  <HiOutlineMail size={22} />
                 </a>
               </div>
             </div>
           </div>
-          <hr className='my-8 border-zinc-200/80' />
-          <div className='flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left'>
+        </div>
+        <div className='border-t border-zinc-200'>
+          <div className='max-w-300 mx-auto px-4 sm:px-6 py-6 flex flex-col-reverse items-center justify-between gap-3 sm:flex-row'>
             <p className='text-xs sm:text-sm text-zinc-500'>
               © {new Date().getFullYear()} {PROFILE.name}. All rights reserved.
             </p>
+            <a href='#top' className={textLink}>
+              Back to top ↑
+            </a>
           </div>
         </div>
       </footer>

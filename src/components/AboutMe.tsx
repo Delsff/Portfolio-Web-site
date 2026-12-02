@@ -54,7 +54,7 @@ const STACK = [
 export const AboutMe = () => {
   return (
     <FadeIn>
-      <section className='min-h-screen max-w-300 mx-auto px-4 py-16 md:py-24 font-sans' id='about'>
+      <section className='max-w-300 mx-auto px-4 py-16 md:py-24 font-sans' id='about'>
         <div className='text-center max-w-2xl mx-auto'>
           <h2 className='text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-zinc-900 leading-tight'>
             About Me

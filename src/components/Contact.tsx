@@ -1,4 +1,3 @@
-import { MapPin } from 'lucide-react';
 import { MdEmail } from 'react-icons/md';
 import ContactForm from './Form/FormEmail';
 import { FadeIn } from './Animate/FrameMotion';
@@ -45,11 +44,6 @@ export const Contact = () => {
                   </span>
                 </div>
               </a>
-              <div className='w-full border border-zinc-200/80 rounded-2xl p-4 flex items-center gap-4 bg-white shadow-sm'>
-                <div className='p-3 bg-zinc-100 rounded-xl text-zinc-900 shrink-0'>
-                  <MapPin size={24} />
-                </div>
-              </div>
             </div>
             <div className='mt-8 sm:mt-10'>
               <p className='text-lg font-semibold tracking-tight text-zinc-900 mb-4'>

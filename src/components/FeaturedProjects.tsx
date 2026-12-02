@@ -69,7 +69,9 @@ const PROJECTS: Project[] = [
   },
 ];
 
-const linkClass = 'text-zinc-500 hover:text-zinc-900 transition-colors p-1';
+const linkClass =
+  'inline-flex items-center justify-center size-10 rounded-full text-zinc-500 ' +
+  'hover:text-zinc-900 hover:bg-zinc-100 transition-colors';
 
 export const FeaturedProjects = () => {
   return (
@@ -115,7 +117,7 @@ export const FeaturedProjects = () => {
                         {project.kind}
                       </span>
                     </div>
-                    <div className='flex items-center gap-3 shrink-0'>
+                    <div className='flex items-center gap-1 shrink-0'>
                       <a
                         href={project.repo}
                         target='_blank'
