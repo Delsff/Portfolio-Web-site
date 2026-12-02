@@ -17,7 +17,7 @@ const PROJECTS: Project[] = [
   {
     title: 'TaskFlow',
     kind: 'Full stack',
-    image: '/imgProject/Task-flow.png',
+    image: '/imgProject/taskflow.png',
     alt: 'TaskFlow dashboard with statistics and a task list',
     description:
       'A full-stack task manager with JWT authentication, tasks with priorities, due dates, descriptions and tags, server-side search, filtering and pagination, live statistics and account settings. Covered by API tests and CI.',
@@ -28,7 +28,7 @@ const PROJECTS: Project[] = [
   {
     title: 'Roast & Bean',
     kind: 'Full stack',
-    image: '/imgProject/coffe-shop.png',
+    image: '/imgProject/roastandbean.png',
     alt: 'Roast & Bean coffee store catalog',
     description:
       'A full-stack e-commerce app for a specialty coffee shop: product catalog with filters, persistent cart, JWT authentication with roles, order management and an admin panel. Order totals are calculated on the server.',
